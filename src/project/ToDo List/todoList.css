@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* background-color: rgb(4, 60, 56); */
+}
+
+body{
+    background-color: rgb(4, 60, 56);
+}
+.form{
+    background-color: #fff;
+}
+
+.todo-container{
+    text-align: center;
+    width: 50%;
+    height: auto;
+    margin: auto;
+    margin-top: 50px;
+    padding: 20px;
+    /* background-color: #fff; */
+     /* background-color: rgb(4, 60, 56); */
+}
+
+.todo-container h1{
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+
+}
+.todo-container h2{
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+
+}
+.todo-container button.clear-all{
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ec0909;
+    color: #fff;
+    cursor: pointer;
+}
+.todo-container button.clear-all:hover {
+    background-color: #b70000;
+    /* color: #000; */
+}
+
+.input-container{
+    margin: 20px auto;
+    text-align: center;
+    width: 100%;
+    gap: 10px;
+    background-color: rgb(4, 60, 56)
+}
+
+.todo-input{
+    padding-left: 5px;
+    width: 300px;
+    height: 45px;
+    flex-grow: 1;
+    outline: none;
+    border: none;
+    border-radius: 10px 0 0 10px;
+    background-color: #fff;
+    
+}
+
+.todo-btn{
+    height: 45px;
+    width: 100px;
+    border: none;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+    background: #88b6ea;
+}
+.todo-btn:hover {
+  background: #f7fd55;
+}
+
+.todo-items{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 50px;
+    list-style: none;
+}
+.todo-items span{
+    background-color: #fff;
+}
+
+.del-btn{
+    cursor: pointer;
+    width: 25px;
+    height: 25px;
+    background-color: #ec0909;
+    border: none;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    border-radius: 50px;
+    margin-right: 10px;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.com-btn{
+    cursor: pointer;
+    width: 25px;
+    height: 25px;
+    background-color: #51d553;
+    text-align: center;
+    border: none;
+    margin-left: auto;
+    margin-right: 30px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    border-radius: 50px;
+}
+
+/* ===================== */
+/* ✅ RESPONSIVE CSS ONLY */
+/* ===================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+    .todo-container {
+        width: 70%;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+    .todo-container {
+        width: 95%;
+        margin-top: 20px;
+        padding: 15px;
+    }
+
+    .todo-input {
+        width: 65%;
+    }
+
+    .todo-btn {
+        width: 35%;
+    }
+
+    .todo-items {
+        width: 100%;
+        padding: 8px;
+    }
+
+    .com-btn {
+        margin-right: 15px;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 400px) {
+    .todo-input {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 10px;
+    }
+
+    .todo-btn {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .input-container {
+        display: flex;
+        flex-direction: column;
+    }
+}
