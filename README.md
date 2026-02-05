@@ -1,3 +1,4 @@
+
 # React To-Do List App
 
 A simple and beginner-friendly To-Do List application built using React.  
@@ -69,3 +70,7 @@ GitHub: https://github.com/yemanfatima18
 ## Support
 
 If you like this project, please give it a star.
+
+# ToDo-app
+This is a React-based To-Do List application that allows users to manage daily tasks efficiently. The app supports adding new tasks, marking tasks as completed, deleting individual tasks, and clearing all tasks. It uses React Hooks for state management and follows clean component-based architecture.
+
